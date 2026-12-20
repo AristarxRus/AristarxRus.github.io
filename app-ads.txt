@@ -2464,3 +2464,34 @@ videoheroes.tv, 212428, RESELLER, 064bc410192443d8
 video.unrulymedia.com, 475093422, RESELLER
 rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 23876, RESELLER, 0bfd66d529a55807
+admixer.com, 1090745109, RESELLER
+ads.sber.ru, 1090745109, DIRECT
+ads.vk.com, 1090745109, DIRECT
+adwmg.com, 1090745109, RESELLER
+betweendigital.ru, 1090745109, DIRECT
+bid.mindtos, 1090745109, DIRECT
+bidease.com, 1090745109, DIRECT
+bigo.sg, 1090745109, RESELLER
+buzzoola.com/ru/, 1090745109, DIRECT
+byyd.me, 1090745109, DIRECT
+dsp.videolink.host, 1090745109, DIRECT
+gamoshi.io, 267-b4800, RESELLER
+hybrid.ai, 1090745109, DIRECT
+ignitemediatech.com, 1090745109, RESELLER
+lacunaads.com, 1090745109, DIRECT
+lbs-ru1.ads.betweendigital.com, 1090745109, DIRECT
+mediasniper.ru, 1090745109, DIRECT
+mintegral.com, 1090745109, DIRECT
+ozon.ru, 1090745109, DIRECT
+persona.ly, 1090745109, DIRECT
+pubmatic.com, 1090745109, RESELLER
+rtb.dvgroup.com, 1090745109, DIRECT
+rtb.zentotem.net, 1090745109, DIRECT
+sape.ru, 1090745109, DIRECT
+soloway.ru, 1090745109, DIRECT
+ssp.al-adtech.com, 1090745109, DIRECT
+target.vk.ru, 1090745109, DIRECT
+upravel.com, 1090745109, DIRECT
+ushareit.com, 1090745109, DIRECT
+vk_eu.rtb.rtblab.net, 1090745109, DIRECT
+zmaticoo.com, 1090745109, DIRECT
